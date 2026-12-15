@@ -1,5 +1,5 @@
 <img src="https://64.media.tumblr.com/b2a27be8df0f47645bbda4947918457f/aff942c128dac0f9-0d/s540x810/cbfdece12cd5d0f5732c17bf5e1f1d13104943ec.gifv"/>
-<p><strong>Frankiesgrave</strong>&ensp;&ensp;&ensp;&ensp;<a href="https://fuchsiabardofblood.straw.page">strawpage</a>&ensp;<a href="https://pronouns.cc/@frankiesgrave">pronouns.cc</a><p>
+<p><strong>Frankiesgrave</strong>&ensp;&ensp;&ensp;&ensp;<img src="https://64.media.tumblr.com/9b93df2635047b3e881c21b6f61a675a/0cb39022775e6283-2f/s75x75_c1/c2a93c0380691fad346bfe1b5a08329e92584b9b.gifv"/><a href="https://fuchsiabardofblood.straw.page">strawpage</a>&ensp;<a href="https://pronouns.cc/@frankiesgrave">pronouns.cc</a><p>
 <p>3D modeler & Artist</p>
 <p></p><img src="https://komarev.com/ghpvc/?username=fuchsiabardofhope&color=A60A51"/>
 <strong>stamps</strong>
